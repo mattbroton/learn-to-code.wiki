@@ -9,3 +9,5 @@ There are other ones you can get such as [Atom](https://atom.io/), but I have ne
 ## Python
 
 [Python](https://www.python.org/) is what we will now need if we want to do some coding. This will allow us to compile and run the documents we edit in Sublime.
+
+# Windows
