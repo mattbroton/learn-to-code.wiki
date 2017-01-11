@@ -1,9 +1,8 @@
 Functions are the meat of any code. It is what makes everything simple and easy to understand. A function can simply be defined as such.
 
-    Given input(s) that will be used to create an output.
+    Given some input(s), the function will then do an operation and return an output.
 
-I put something into a box and the box does something and then I open the box and get my 
-
+I put something into a box and the box does something and then I open the box and get my output.
 
 input -> box -> output
 
